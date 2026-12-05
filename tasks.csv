@@ -1,0 +1,7 @@
+id,title,description,category,priority,due_date,status,completed_date
+1,Complete Python assignment,"Finish loops, functions, and file handling tasks",Academic,High,2026-12-05,Completed,2026-12-03
+2,Prepare for Maths test,Practice calculus and probability problems,Academic,High,2026-12-06,Pending,
+3,Complete ML project,Train baseline model and evaluate accuracy,Project,Medium,2026-12-08,In Progress,
+4,Read a book,Read two chapters before sleep,Personal,Low,2026-12-10,Pending,
+5,Revise SQL,"Review joins, group by, and subqueries",Academic,Medium,2026-12-07,Completed,2026-12-04
+6,reading book,reading the vincis code,Personal,Medium,2026-12-10,Pending,
